@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Source art (commit exports only, not source files)
+*.psd
+*.aseprite
+*.kra
+*.xcf
+
+# Godot project source folders (export builds belong in games/<slug>/build/)
+godot-source/
+*.godot/
+
+# Node tooling (if added later)
+node_modules/
+package-lock.json

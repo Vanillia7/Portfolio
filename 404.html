@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/reset.css" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <style>
+    .err-page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: var(--space-4);
+      gap: var(--space-3);
+    }
+    .err-code {
+      font-family: var(--font-pixel);
+      font-size: 96px;
+      color: var(--accent-2);
+      text-shadow: 6px 6px 0 var(--border), 6px 6px 0 var(--accent);
+      line-height: 1;
+    }
+    .err-msg {
+      font-family: var(--font-pixel);
+      font-size: var(--fs-md);
+      color: var(--accent);
+    }
+    .err-sub {
+      font-size: var(--fs-lg);
+      color: var(--fg-dim);
+      max-width: 500px;
+    }
+  </style>
+</head>
+<body>
+  <main class="err-page">
+    <div class="err-code">404</div>
+    <p class="err-msg">GAME OVER</p>
+    <p class="err-sub">The page you're looking for doesn't exist. Maybe it was a developer build that got pulled.</p>
+    <a href="/" class="btn">RETURN TO MENU</a>
+  </main>
+</body>
+</html>

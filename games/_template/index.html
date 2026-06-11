@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!--
+  TEMPLATE for a per-game page.
+  When adding a new game:
+    1. Copy this entire folder (`games/_template/`) to `games/<your-slug>/`
+    2. Replace EVERY [BRACKET] placeholder below
+    3. Drop your Godot HTML5 export into `games/<your-slug>/build/`
+       (must contain index.html, index.js, index.wasm, index.pck)
+    4. Update the iframe data-width / data-height to match your game's resolution
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[GAME TITLE] — Your Name</title>
+  <meta name="description" content="[Short game description]" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/reset.css" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">YOUR_NAME</a>
+      <nav class="nav">
+        <a href="/#games">Games</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="game-page">
+    <div class="container">
+
+      <h1>[GAME TITLE]</h1>
+      <p class="tagline">[Short tagline — one sentence about the game.]</p>
+
+      <div class="embed-wrap">
+        <div
+          class="embed-placeholder"
+          data-embed-placeholder
+          data-src="build/index.html"
+          data-width="960"
+          data-height="600"
+        >
+          <div class="play-btn">&#9658; CLICK TO LOAD</div>
+          <div class="size-note">~25 MB &middot; loads in browser</div>
+        </div>
+      </div>
+
+      <div class="game-meta">
+        <div class="meta-block">
+          <h2>// ABOUT</h2>
+          <p>
+            [Longer description here. What's the game about, what's the hook,
+            what was the dev process like, what tech you used.]
+          </p>
+        </div>
+
+        <div class="meta-block">
+          <h2>// CONTROLS</h2>
+          <ul>
+            <li>Arrow keys / WASD — Move</li>
+            <li>Space — Jump</li>
+            <li>Z — Action</li>
+          </ul>
+        </div>
+
+        <div class="meta-block">
+          <h2>// DETAILS</h2>
+          <ul>
+            <li>Engine: Godot 4</li>
+            <li>Made: [YEAR]</li>
+            <li>Platform: Web (HTML5)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="external-links">
+        <a class="btn" href="[ITCH.IO URL]" target="_blank" rel="noopener">PLAY ON ITCH.IO</a>
+        <a class="btn" href="[GITHUB URL]" target="_blank" rel="noopener">SOURCE</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="links">
+        <a href="https://yourname.itch.io" target="_blank" rel="noopener">ITCH.IO</a>
+        <a href="https://github.com/yourname" target="_blank" rel="noopener">GITHUB</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

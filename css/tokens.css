@@ -1,0 +1,39 @@
+:root {
+  /* Color palette — retro pixel */
+  --bg:        #1a1a2e;
+  --bg-alt:    #16213e;
+  --bg-card:   #0f1729;
+  --fg:        #e8e8e8;
+  --fg-dim:    #a0a8c0;
+  --accent:    #f5d547; /* pixel gold */
+  --accent-2:  #ff5c8a; /* pixel pink */
+  --accent-3:  #5cd4ff; /* pixel cyan */
+  --border:    #0f0f1e;
+  --border-hi: #3a3a5e;
+
+  /* Fonts (loaded via Google Fonts in index head; see README to self-host) */
+  --font-pixel: "Press Start 2P", "Courier New", monospace;
+  --font-body:  "VT323", "Courier New", monospace;
+
+  /* Type scale */
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-md: 18px;
+  --fs-lg: 24px;
+  --fs-xl: 32px;
+  --fs-2xl: 48px;
+
+  /* Spacing */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+
+  /* Layout */
+  --max-w: 1100px;
+  --radius: 0; /* pixel-art = sharp corners */
+}
+
+img, iframe, canvas { image-rendering: pixelated; image-rendering: crisp-edges; }

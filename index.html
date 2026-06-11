@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vanilliah's — Gamedev Portfolio</title>
+  <meta name="description" content="Gamedev portfolio — playable Godot demos." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">Vanilliah</a>
+      <nav class="nav">
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main id="games" class="section">
+    <div class="container">
+      <h2 class="section-title">// PLAYABLE GAMES</h2>
+
+      <div class="game-grid">
+
+        <!-- Game cards. Add a new <article> per game. -->
+        <article class="game-card">
+          <a href="games/eidolon/">
+            <img class="thumb" src="thumnail-eidolon.png" alt="Eidolon thumbnail" />
+            <div class="body">
+              <h3>EIDOLON</h3>
+              <p class="desc">Gather cybernetics and parts through exploring the city and salvaging what you can to put together your Eidolon</p>
+              <div class="tags">
+                <span class="tag">GameMaker 2</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card">
+          <a href="games/floorphobia/">
+            <img class="thumb" src="thumnail-floorphobia.png" alt="Floorphobia thumbnail" />
+            <div class="body">
+              <h3>FLOORPHOBIA</h3>
+              <p class="desc">3D Platformer with a bird with a desire for collecting coins but has fear of the floor </p>
+              <div class="tags">
+                <span class="tag">UE5</span>
+                <span class="tag">3D Platformer</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card">
+          <a href="games/gravitational-obliviousness/">
+            <img class="thumb" src="thumnail-gravitational-obliviousness.png" alt="Gravitational Obliviousness thumbnail" />
+            <div class="body">
+              <h3>GRAVITATIONAL OBLIVIOUSNESS</h3>
+              <p class="desc"> you are tryingy to escape the city using your gravtional core without getting caught</p>
+              <div class="tags">
+                <span class="tag">GameMaker 2</span>
+                <span class="tag">2D Platformer</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card">
+          <a href="games/orclings/">
+            <img class="thumb" src="thumnail-orclings.png" alt="Orclings thumbnail" />
+            <div class="body">
+              <h3>ORCLINGS</h3>
+              <p class="desc">Work together with the orcs to esacpe the dungeon</p>
+              <div class="tags">
+                <span class="tag">C++</span>
+                <span class="tag">SFML</span>
+                <span class="tag">2D Platformer</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card">
+          <a href="games/slimes/">
+            <img class="thumb" src="thumnail-slimes.png" alt="Slimes thumbnail" />
+            <div class="body">
+              <h3>SLIMES</h3>
+              <p class="desc">Survive as long as possible from the hordes of attaking slimes by using your fire magic</p>
+              <div class="tags">
+                <span class="tag">GameMaker 2</span>
+                <span class="tag">Horde survivor</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+
+        <!-- Add more <article class="game-card">...</article> blocks here as you ship games. -->
+
+      </div>
+    </div>
+  </main>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">// ABOUT</h2>
+      <p style="max-width: 700px; font-size: var(--fs-lg);">
+        I am a game designer and software enginer that is passionate about making games
+      </p>
+    </div>
+  </section>
+
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="links">
+        <a href="https://vanilliah.itch.io/" target="_blank" rel="noopener">ITCH.IO</a>
+        <a href="https://github.com/Vanillia7" target="_blank" rel="noopener">GITHUB</a>
+      </div>
+      <p class="copy">&copy; <span id="year"></span> Vanilliah</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
